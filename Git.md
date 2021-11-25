@@ -5,6 +5,7 @@ På din lokala maskin skriver du t.ex `git checkout lexx/register-user` för att
 # Branches
 
 ## Skapa ny branch via terminalen
+(exempel)
 `git checkout -b lexx/cool-branch`
 
 # Länkar
