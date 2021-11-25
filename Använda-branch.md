@@ -1,5 +1,5 @@
-Skapa först en branch med namnet av din task och namn, t.ex: lexx/register-user
+Skapa först en branch med namnet av din task och namn, t.ex: `lexx/register-user`
 
-Clone ner repot om du inte redan gjort med HTTP: git clone https://github.com/LexxUtopia/ec-recept-app-front.git eller SSH: git clone git@github.com:LexxUtopia/ec-recept-app-front.git
+Clone ner repot om du inte redan gjort med HTTP: `git clone https://github.com/LexxUtopia/ec-recept-app-front.git` eller SSH: `git clone git@github.com:LexxUtopia/ec-recept-app-front.git`
 
-På din lokala maskin skriver du t.ex git checkout lexx/register-user för att börja arbeta i din branch.
+På din lokala maskin skriver du t.ex `git checkout lexx/register-user` för att börja arbeta i din branch.
